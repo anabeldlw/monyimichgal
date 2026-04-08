@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wedding Invitation</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Crimson Text', serif;
+            background: #faf5f0;
+            color: #5a3e2b;
+            line-height: 1.8;
+        }
+
+        .invitation {
+            max-width: 800px;
+            margin: 50px auto;
+            background: #fffef9;
+            padding: 70px 50px;
+            box-shadow: 0 10px 40px rgba(139, 90, 43, 0.15);
+            border: 3px double #b8860b;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 50px;
+            padding-bottom: 30px;
+            border-bottom: 1px solid #c9a961;
+        }
+
+        .header h1 {
+            font-size: 2.8em;
+            font-weight: 400;
+            color: #6b4423;
+            margin-bottom: 15px;
+            font-family: 'Playfair Display', serif;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        .header .subtitle {
+            font-size: 1.2em;
+            color: #8b6f47;
+            font-style: italic;
+            font-family: 'Crimson Text', serif;
+            font-weight: 400;
+        }
+
+        .names {
+            text-align: center;
+            margin: 50px 0;
+        }
+
+        .names h2 {
+            font-size: 4.5em;
+            font-weight: 400;
+            color: #5a3e2b;
+            margin: 10px 0;
+            font-family: 'Playfair Display', serif;
+            letter-spacing: 2px;
+        }
+
+        .ampersand {
+            font-size: 2.5em;
+            color: #c9a961;
+            margin: 25px 0;
+            font-style: italic;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .couple-photo {
+            text-align: center;
+            margin: 50px 0;
+        }
+
+        .couple-photo img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 0;
+            box-shadow: 0 5px 20px rgba(139, 90, 43, 0.2);
+            border: 8px solid #c9a961;
+            padding: 5px;
+            background: #fffef9;
+        }
+
+        .date-location {
+            text-align: center;
+            margin: 50px 0;
+            padding: 40px;
+            background: #fcf9f4;
+            border-top: 1px solid #c9a961;
+            border-bottom: 1px solid #c9a961;
+        }
+
+        .date-location h3 {
+            font-size: 1.8em;
+            color: #6b4423;
+            margin-bottom: 20px;
+            font-weight: 600;
+            font-family: 'Playfair Display', serif;
+            letter-spacing: 2px;
+        }
+
+        .date-location p {
+            font-size: 1.2em;
+            color: #7a5c3d;
+            margin: 8px 0;
+            font-family: 'Crimson Text', serif;
+            font-weight: 400;
+        }
+
+        .details {
+            margin: 50px 0;
+        }
+
+        .detail-section {
+            margin: 40px 0;
+            text-align: center;
+        }
+
+        .detail-section h4 {
+            font-size: 1.6em;
+            color: #6b4423;
+            margin-bottom: 15px;
+            font-weight: 600;
+            font-family: 'Playfair Display', serif;
+            letter-spacing: 2px;
+        }
+
+        .detail-section p {
+            font-size: 1.15em;
+            color: #7a5c3d;
+            margin: 8px 0;
+            font-family: 'Crimson Text', serif;
+            font-weight: 400;
+        }
+
+        .rsvp {
+            text-align: center;
+            margin: 50px 0;
+            padding: 45px;
+            background: #D2B48C;
+            color: #fffef9;
+            border-top: 3px solid #b8860b;
+            border-bottom: 3px solid #b8860b;
+        }
+
+        .rsvp h3 {
+            font-size: 2.2em;
+            margin-bottom: 25px;
+            font-weight: 600;
+            font-family: 'Playfair Display', serif;
+            letter-spacing: 3px;
+        }
+
+        .rsvp p {
+            font-size: 1.2em;
+            margin: 12px 0;
+            font-family: 'Crimson Text', serif;
+            font-weight: 400;
+        }
+
+        .rsvp a {
+            color: #fffef9;
+            text-decoration: none;
+            border-bottom: 1px solid #fffef9;
+        }
+
+        .map-section {
+            margin: 50px 0;
+            text-align: center;
+        }
+
+        .map-section h3 {
+            font-size: 1.8em;
+            color: #6b4423;
+            margin-bottom: 30px;
+            font-weight: 600;
+            font-family: 'Playfair Display', serif;
+            letter-spacing: 2px;
+        }
+
+        .map-container {
+            width: 100%;
+            height: 400px;
+            border-radius: 0;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(139, 90, 43, 0.15);
+            margin-bottom: 25px;
+            border: 2px solid #c9a961;
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        .directions-btn {
+            display: inline-block;
+            padding: 15px 45px;
+            background: #D2B48C;
+            color: #fffef9;
+            text-decoration: none;
+            border-radius: 0;
+            font-size: 1.1em;
+            transition: all 0.3s;
+            margin-top: 20px;
+            font-family: 'Crimson Text', serif;
+            font-weight: 600;
+            letter-spacing: 1px;
+            border: 2px solid #8b5a3c;
+        }
+
+        .directions-btn:hover {
+            background: #BC8F8F;
+            color: #8b5a3c;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(139, 90, 43, 0.2);
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 35px;
+            border-top: 1px solid #c9a961;
+            color: #8b6f47;
+            font-size: 1.1em;
+            font-style: italic;
+            font-family: 'Crimson Text', serif;
+        }
+
+        @media (max-width: 768px) {
+            .invitation {
+                margin: 20px;
+                padding: 40px 20px;
+            }
+
+            .header h1 {
+                font-size: 2.5em;
+            }
+
+            .names h2 {
+                font-size: 2.8em;
+            }
+
+            .ampersand {
+                font-size: 2em;
+            }
+
+            .map-container {
+                height: 300px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="invitation">
+        <div class="header">
+            <h1>Wedding Invitation</h1>
+            <p class="subtitle">Together with their families</p>
+        </div>
+
+        <div class="names">
+            <h2>Mony</h2>
+            <div class="ampersand">&</div>
+            <h2>Michał</h2>
+        </div>
+
+        <!-- Couple Photo Section -->
+        <!-- To add your photo: Put your image file in the "images" folder and update the filename below -->
+        <div class="couple-photo">
+            <img src="couple.jpg" alt="Mony & Michał">
+        </div>
+
+        <div class="date-location">
+            <h3>Saturday, August 28, 2027</h3>
+            <p>at 2:00 in the afternoon</p>
+            <p style="margin-top: 20px; font-weight: bold;">Brzozowa Enklawa</p>
+            <p>Kraśniów 25</p>
+            <p>Opatowiec 28-520</p>
+        </div>
+
+        <div class="details">
+            <div class="detail-section">
+                <h4>Ceremony</h4>
+                <p>2:00 PM</p>
+                <p>Brzozowa Enklawa</p>
+            </div>
+
+            <div class="detail-section">
+                <h4>Reception</h4>
+                <p>3:00 PM</p>
+                <p>Brzozowa Enklawa</p>
+                <p>Dinner & Dancing to Follow</p>
+            </div>
+        </div>
+
+        <div class="map-section">
+            <h3>Location</h3>
+            <div class="map-container">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2531.5!2d20.8!3d50.2!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zS3JhxZtuacOzdyAyNSwgMjgtNTIwIE9wYXRvd2llYywgUG9sYW5k!5e0!3m2!1sen!2sus!4v1234567890"
+                    allowfullscreen=""
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+            <a href="https://www.google.com/maps/search/?api=1&query=Kraśniów+25,+28-520+Opatowiec,+Poland"
+               target="_blank"
+               class="directions-btn">
+                📍 Get Directions
+            </a>
+        </div>
+
+        <div class="rsvp">
+            <h3>Please RSVP</h3>
+            <p>Kindly respond by May 1, 2026</p>
+            <p>Contact: <a href="mailto:mony.larreaw@email.com">mony.larreaw@email.com</a></p>
+            <p>Phone: (+48) 514 631 849</p>
+        </div>
+
+        <div class="footer">
+            <p>We can't wait to celebrate with you!</p>
+        </div>
+    </div>
+</body>
+</html>
